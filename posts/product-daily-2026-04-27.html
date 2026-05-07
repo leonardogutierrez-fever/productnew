@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Daily — April 27, 2026</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 860px;
+    margin: 32px auto;
+    padding: 0 24px;
+    color: #1f2328;
+    line-height: 1.55;
+  }
+  header {
+    border-bottom: 2px solid #d0d7de;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .meta { color: #57606a; font-size: 14px; }
+  h2 {
+    border-bottom: 1px solid #d0d7de;
+    padding-bottom: 6px;
+    margin-top: 36px;
+    font-size: 22px;
+  }
+  h3 { margin: 18px 0 6px; font-size: 17px; }
+  .card {
+    background: #f6f8fa;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 12px 0;
+  }
+  .source { color: #57606a; font-size: 13px; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: #ddf4ff;
+    color: #0969da;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .tag.tool { background: #fff8c5; color: #7d4e00; }
+  .tag.tip { background: #dafbe1; color: #1a7f37; }
+  a { color: #0969da; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .summary {
+    background: #fff8e6;
+    border-left: 4px solid #f0b400;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 40px; color: #57606a; font-size: 12px; border-top: 1px solid #d0d7de; padding-top: 12px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Product Daily</h1>
+  <div class="meta">Monday, April 27, 2026 — A daily scan of what's worth reading from the top product management blogs.</div>
+</header>
+
+<div class="summary">
+  <strong>TL;DR for today:</strong> Marty Cagan reframes "product coaching" in the AI era. Lenny dives into AI-agent architecture choices. Reforge gets acquired by Miro and ships an AI product line. UserTesting rolls out an April release with AI workflows + a Figma integration. Same-day AI prototyping is now table stakes for discovery.
+</div>
+
+<h2>1. New practices &amp; tips</h2>
+
+<div class="card">
+  <span class="tag tip">PRACTICE</span>
+  <h3>Marty Cagan: AI as a Product Coach (Apr 17)</h3>
+  <p>Cagan revisits product coaching for the AI era. His take: foundation models can now serve as a practical, always-on coach for PMs — useful for stress-testing assumptions, role-playing customer conversations, and reviewing artifacts. But he's clear about the limits: human judgment still matters most for taste, ethics, and the messy political work of getting a team aligned. The actionable nugget is to use AI to <em>build</em> product sense (run reps faster), not to outsource the thinking.</p>
+  <div class="source">Source: Silicon Valley Product Group (svpg.com)</div>
+</div>
+
+<div class="card">
+  <span class="tag tip">PRACTICE</span>
+  <h3>Marty Cagan: Two Models of Product Discovery (Apr 16)</h3>
+  <p>A short, sharp distinction between the "project model" (output-focused, feature-factory mindset) and the product operating model (outcome-focused, continuous discovery). Worth re-reading whenever a stakeholder pushes for a fixed feature list with a fixed date.</p>
+  <div class="source">Source: Silicon Valley Product Group (svpg.com)</div>
+</div>
+
+<div class="card">
+  <span class="tag tip">PRACTICE</span>
+  <h3>Lenny Rachitsky: Not All AI Agents Are Created Equal (Apr 15)</h3>
+  <p>Lenny's framework for prioritizing AI-agent initiatives. Three architectural categories of agents (workflow, conversational, autonomous), how to match the architecture to the use case, ROI metrics that actually hold up, and how to spot when you've picked the wrong architecture early enough to course-correct. Useful if your team is being pushed to "add an agent" without a clear bet.</p>
+  <div class="source">Source: Lenny's Newsletter</div>
+</div>
+
+<div class="card">
+  <span class="tag tip">PRACTICE</span>
+  <h3>Lenny + Simon Willison: An AI State of the Union (Apr 2, revisited)</h3>
+  <p>Simon Willison's argument that November 2025 was the inflection point — coding agents went from "mostly works" to "almost always does what you want." For PMs, the implication is that prototyping cycles are now hours, not weeks, and that mid-career engineers and IC PMs who only orchestrate are most exposed. The counter-move: get your hands on the tools yourself.</p>
+  <div class="source">Source: Lenny's Newsletter / simonwillison.net</div>
+</div>
+
+<div class="card">
+  <span class="tag tip">TREND</span>
+  <h3>Productside / Product School: The "Full-Stack PM" expectation</h3>
+  <p>The bar in 2026: PMs are expected to speak design, read data deeply, understand model behavior at a high level, and have a credible view on distribution and pricing. The corollary trend that keeps showing up: <em>speed of learning is the moat</em>. When AI lets competitors clone your UX in weeks, the durable advantage is how fast your org notices change and updates its beliefs.</p>
+  <div class="source">Source: productschool.com / productside.com</div>
+</div>
+
+<div class="card">
+  <span class="tag tip">TECHNIQUE</span>
+  <h3>Same-day prototyping in discovery (Productboard, Builder.io)</h3>
+  <p>Multiple discovery posts this week converge on the same shift: you can now validate the shape of an idea the day it appears, without an engineer or a designer in the loop. The recommended pattern — describe the idea in natural language, generate a working prototype with Lovable / Bolt / v0 / Replit, put it in front of 3–5 customers, kill or iterate by end of day. PRDs increasingly start <em>after</em> the first prototype rather than before.</p>
+  <div class="source">Source: Productboard, Builder.io, Product Talk</div>
+</div>
+
+<h2>2. New AI tools &amp; releases</h2>
+
+<div class="card">
+  <span class="tag tool">RELEASE</span>
+  <h3>UserTesting — April 2026 Release</h3>
+  <p>Headline features: AI-powered workflows that capture richer customer feedback and surface themes automatically, plus <strong>UserTesting for Figma</strong> — designers can run tests directly inside Figma without breaking flow, catching usability issues before development. Worth a look if you're spending too much time hand-coding insights from raw session videos.</p>
+  <div class="source">Source: usertesting.com</div>
+</div>
+
+<div class="card">
+  <span class="tag tool">PLATFORM</span>
+  <h3>Reforge AI / Research / Insights — and the Miro acquisition</h3>
+  <p>Reforge was acquired by Miro in March, and is now shipping a three-product AI suite: Reforge AI (frameworks-as-coach), Reforge Research (synthesizes interviews and surveys), and Reforge Insights (benchmark data). The strategic play: pair Miro's collaboration surface with Reforge's PM frameworks. Worth tracking if your team already lives in Miro.</p>
+  <div class="source">Source: reforge.com / Uxcel review</div>
+</div>
+
+<div class="card">
+  <span class="tag tool">TOOL</span>
+  <h3>ChatPRD — now integrated with Lovable, Bolt, v0</h3>
+  <p>ChatPRD remains the most-cited AI PM doc tool (claims ~100K PMs). The current pitch: write the PRD in ChatPRD, then push directly to Linear, sync to Notion, share to Slack, and spin up a working prototype in v0, Lovable, or bolt.new without leaving the doc. Effectively a "PRD → prototype" pipeline.</p>
+  <div class="source">Source: chatprd.ai</div>
+</div>
+
+<div class="card">
+  <span class="tag tool">CATEGORY</span>
+  <h3>The current "stack" being recommended for PMs</h3>
+  <p>Across the 2026 round-ups (prodmgmt.world, Replit blog, ChatPRD, Skillify), the consensus stack looks like this:</p>
+  <ul>
+    <li><strong>Writing / specs:</strong> ChatPRD, Claude, Notion AI</li>
+    <li><strong>Research synthesis:</strong> Dovetail, Perplexity, UserTesting AI</li>
+    <li><strong>Prototyping:</strong> Lovable, Bolt, v0, Replit, Figma AI</li>
+    <li><strong>Coding alongside engineers:</strong> Cursor, Claude Code</li>
+    <li><strong>Analytics / behavior:</strong> Mixpanel AI, Pendo, Amplitude AI</li>
+  </ul>
+  <p>If you're not using at least one tool from each category, you're probably the slowest PM in the room.</p>
+  <div class="source">Source: prodmgmt.world, blog.replit.com, skillifysolutions.com</div>
+</div>
+
+<h2>What I'd actually do today</h2>
+<ul>
+  <li>Read Cagan's "AI as Product Coach" piece — 10 minutes, will reframe how you use Claude/ChatGPT for product work.</li>
+  <li>Pick one AI prototyping tool (Lovable or v0) and spin up a throwaway prototype for a current discovery question by end of day.</li>
+  <li>If you're using UserTesting, check whether the April release is enabled in your workspace — the Figma integration alone is worth a sprint.</li>
+  <li>Skim Lenny's "Not all AI agents are created equal" before the next time someone asks you to "add an agent" to your roadmap.</li>
+</ul>
+
+<footer>
+  Generated automatically on April 27, 2026 from public posts on Lenny's Newsletter, SVPG, Mind the Product, Reforge, Productside, Product School, Productboard, Product Talk, UserTesting, and ChatPRD. Where exact dates are listed they were taken from search results; some descriptions are paraphrased.
+</footer>
+
+</body>
+</html>

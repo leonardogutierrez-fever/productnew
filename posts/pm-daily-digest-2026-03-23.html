@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PM Daily Digest — March 23, 2026</title>
+  <style>
+    :root {
+      --bg: #f5f4f0;
+      --card: #ffffff;
+      --accent: #1a1a2e;
+      --accent2: #e94560;
+      --accent3: #0f3460;
+      --text: #2d2d2d;
+      --muted: #6b7280;
+      --tag-bg: #eef2ff;
+      --tag-color: #3730a3;
+      --divider: #e5e7eb;
+      --tip-bg: #fef3c7;
+      --tool-bg: #eff6ff;
+      --pill-green: #d1fae5;
+      --pill-green-text: #065f46;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header .label {
+      display: inline-block;
+      background: var(--accent2);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+    header .subtitle {
+      margin-top: 10px;
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+    }
+    header .meta {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+    }
+    header .meta span::before { margin-right: 6px; }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    /* ── Section headers ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      margin-top: 48px;
+    }
+    .section-header .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .section-header.tips .icon { background: var(--tip-bg); }
+    .section-header.tools .icon { background: var(--tool-bg); }
+    .section-header h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .section-header .count {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--divider);
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 16px;
+      border: 1px solid var(--divider);
+      transition: box-shadow 0.2s;
+    }
+    .card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .card-icon {
+      font-size: 22px;
+      line-height: 1;
+      padding-top: 2px;
+    }
+    .card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      flex: 1;
+    }
+    .card-body {
+      font-size: 14.5px;
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .card-body p { margin-bottom: 8px; }
+    .card-body p:last-child { margin-bottom: 0; }
+    .card-body strong { color: var(--accent); }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--tag-bg);
+      color: var(--tag-color);
+      padding: 3px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.3px;
+    }
+    .tag.green {
+      background: var(--pill-green);
+      color: var(--pill-green-text);
+    }
+
+    /* Tool card specifics */
+    .tool-card .card-top { align-items: center; }
+    .tool-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+    .tool-badge.new { background: #fce7f3; color: #9d174d; }
+    .tool-badge.hot { background: #fee2e2; color: #991b1b; }
+    .tool-badge.trending { background: #e0f2fe; color: #075985; }
+
+    .tool-source {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .tool-source:hover { color: var(--accent2); }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 28px 30px;
+      margin-bottom: 16px;
+    }
+    .highlight .hl-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 8px;
+    }
+    .highlight h3 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .highlight p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.78);
+      line-height: 1.7;
+    }
+
+    /* ── Stat bar ── */
+    .stat-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .stat {
+      flex: 1;
+      min-width: 140px;
+      background: var(--card);
+      border: 1px solid var(--divider);
+      border-radius: 12px;
+      padding: 18px 20px;
+      text-align: center;
+    }
+    .stat .num {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent2);
+    }
+    .stat .desc {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* ── Sources ── */
+    .sources {
+      background: var(--card);
+      border: 1px solid var(--divider);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-top: 48px;
+    }
+    .sources h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .sources ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .sources li a {
+      font-size: 13px;
+      color: var(--accent3);
+      text-decoration: none;
+    }
+    .sources li a:hover { text-decoration: underline; color: var(--accent2); }
+    .sources li::before {
+      content: "↗ ";
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 24px;
+      border-top: 1px solid var(--divider);
+      background: var(--card);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .card { padding: 20px; }
+      .highlight { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="label">Daily Digest</div>
+    <h1>Product Management Pulse</h1>
+    <div class="subtitle">Your curated daily briefing from the top PM blogs &amp; news sources</div>
+    <div class="meta">
+      <span>📅 Monday, March 23, 2026</span>
+      <span>📚 8 insights</span>
+      <span>🤖 10 AI tools covered</span>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Key stats -->
+    <div class="stat-row">
+      <div class="stat">
+        <div class="num">73%</div>
+        <div class="desc">of PMs now use at least one AI tool daily — up from 45% in 2024</div>
+      </div>
+      <div class="stat">
+        <div class="num">59%</div>
+        <div class="desc">of PMs say strategy &amp; business acumen are their #1 skill priority</div>
+      </div>
+      <div class="stat">
+        <div class="num">25–30%</div>
+        <div class="desc">reduction in roadmap rework for teams using AI-assisted planning</div>
+      </div>
+    </div>
+
+    <!-- ───── SECTION 1: Tips & Practices ───── -->
+    <div class="section-header tips">
+      <div class="icon">💡</div>
+      <h2>New Practices &amp; Tips</h2>
+      <span class="count">8 items</span>
+    </div>
+
+    <!-- Highlight card -->
+    <div class="highlight">
+      <div class="hl-label">Top Insight of the Day</div>
+      <h3>Your Learning Speed Is Now Your Moat</h3>
+      <p>AI lets anyone clone product experiences in weeks. The real competitive advantage in 2026 isn't the feature set — it's how quickly your organization notices what's changing, updates its beliefs, and ships a different answer. PMs who build rapid-experimentation loops and treat every sprint as a learning sprint are pulling ahead.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🔄</div>
+        <div class="card-title">The PM Role is Shifting to "Architect of Impact"</div>
+      </div>
+      <div class="card-body">
+        <p>Product management is no longer about owning the roadmap — it's about owning outcomes. Leading voices at Product School and SVPG are converging on the same message: PMs who can tie product decisions to business metrics and articulate strategic trade-offs will outperform those who focus on output velocity alone.</p>
+        <p><strong>Tip:</strong> In your next planning cycle, lead with a business case (revenue, retention, CAC impact) before pitching a feature. Build the muscle of working backwards from impact.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Strategy</span>
+        <span class="tag">Business Acumen</span>
+        <span class="tag">Roadmapping</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🤖</div>
+        <div class="card-title">Use AI to Process Feedback at Scale Before Synthesis</div>
+      </div>
+      <div class="card-body">
+        <p>A growing best practice: feed large volumes of qualitative data (500+ support tickets, NPS comments, user interviews) into AI tools <em>before</em> you attempt human synthesis. Let AI surface the top pain-point clusters, then bring your judgment to interpret them. This reverses the old order — AI handles volume, humans handle meaning.</p>
+        <p><strong>Tip:</strong> Try Dovetail or Kraftful for this workflow. Export your Zendesk or Intercom tickets in CSV and run them through a thematic analysis prompt before your next discovery sprint.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">User Research</span>
+        <span class="tag">Discovery</span>
+        <span class="tag">AI Workflow</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🌐</div>
+        <div class="card-title">Design for Product Explainability — Including to AI Agents</div>
+      </div>
+      <div class="card-body">
+        <p>A fresh concept gaining traction: <em>Product Explainability</em> — how clearly a product communicates its purpose, value, behavior, and limits to both users <em>and</em> to AI systems. As AI agents increasingly mediate how people interact with software, products that aren't well-labeled or clearly structured will be misrepresented or missed entirely.</p>
+        <p><strong>Tip:</strong> Audit your product's metadata, help docs, and onboarding copy. Ask: if an AI agent read this, would it understand what problem this product solves and for whom?</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Product Design</span>
+        <span class="tag">AI-Native</span>
+        <span class="tag">Discoverability</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🤝</div>
+        <div class="card-title">Role Overlap Is Not a Bug — It's the New Operating Model</div>
+      </div>
+      <div class="card-body">
+        <p>In 2026, the clean lines between PM, designer, engineer, and data analyst are blurring — and winning teams are leaning into it rather than defending territory. PMs who understand enough code to prototype, designers who write specs, and engineers who shape strategy are creating faster, more coherent products.</p>
+        <p><strong>Tip:</strong> Identify one adjacent skill to invest in this quarter — whether it's reading SQL queries, running your own usability sessions, or building a prototype in Figma or Cursor.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Cross-Functional</span>
+        <span class="tag">T-Shaped Skills</span>
+        <span class="tag">Culture</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🏗️</div>
+        <div class="card-title">SVPG: Beware These Product Model Transformation Anti-Patterns</div>
+      </div>
+      <div class="card-body">
+        <p>SVPG partner Christian Idiodi and coach Marcus Castenfors flagged four common failure modes when orgs move from a project to product operating model this week:</p>
+        <p><strong>1. Losing momentum mid-transformation.</strong> <strong>2. Overcorrecting on team autonomy</strong> — without alignment, autonomy leads to chaos. <strong>3. Ignoring cross-team dependencies</strong> when restructuring. <strong>4. Treating transformation as a product+tech problem only</strong> — while leaving leadership behaviors unchanged.</p>
+        <p>The fix: senior leadership must visibly change how they review work, set context, and reward outcomes over output.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Product Operating Model</span>
+        <span class="tag">SVPG</span>
+        <span class="tag">Org Design</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">📊</div>
+        <div class="card-title">Demand Explainability from Your AI Prioritization Tools</div>
+      </div>
+      <div class="card-body">
+        <p>A new generation of PM tools is responding to a real frustration: PMs don't trust black-box AI recommendations. It's not enough for AI to say "prioritize Feature X." You need to know why — what data sources were used, what signals were weighted, what the confidence level is. The best tools now show their work, making AI recommendations auditable and useful in stakeholder conversations.</p>
+        <p><strong>Tip:</strong> When evaluating any AI prioritization tool, ask vendors: "Can I trace why a feature was ranked this way?" If they can't show you the reasoning chain, keep looking.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Prioritization</span>
+        <span class="tag">AI Trust</span>
+        <span class="tag">Stakeholders</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">📝</div>
+        <div class="card-title">Lenny's Newsletter: Proactive AI Agents Are Coming for PM Busywork</div>
+      </div>
+      <div class="card-body">
+        <p>Lenny Rachitsky highlighted a major shift in his recent content: product management is evolving from using reactive AI (ask a question, get an answer) to proactive AI agents that monitor product signals autonomously and surface recommendations before you even ask. The best AI stacks in 2026, he notes, "will look boring — a small number of tools used consistently, with clear purpose and limits."</p>
+        <p><strong>Tip:</strong> Resist the urge to adopt every new AI tool. Pick 2–3, integrate them deeply, and measure their impact on your actual PM output (time to insights, quality of specs, roadmap accuracy).</p>
+      </div>
+      <div class="tags">
+        <span class="tag">AI Agents</span>
+        <span class="tag">Lenny's Newsletter</span>
+        <span class="tag">Productivity</span>
+      </div>
+    </div>
+
+    <!-- ───── SECTION 2: AI Tools ───── -->
+    <div class="section-header tools" style="margin-top: 52px;">
+      <div class="icon">🛠️</div>
+      <h2>AI Tools Worth Knowing</h2>
+      <span class="count">10 tools</span>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🧵</div>
+        <div class="card-title">Innerview — AI User Research Synthesizer</div>
+        <span class="tool-badge trending">Trending</span>
+      </div>
+      <div class="card-body">
+        <p>Automatically transcribes interviews in 30+ languages, generates AI summaries, and identifies patterns across user sessions. Teams are slashing synthesis time from days to hours. Particularly strong for teams running global discovery with multilingual participants.</p>
+      </div>
+      <div class="tags"><span class="tag">User Research</span><span class="tag">Transcription</span><span class="tag">Synthesis</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">💎</div>
+        <div class="card-title">Figma AI — Design Drafting at Prompt Speed</div>
+        <span class="tool-badge hot">Hot</span>
+      </div>
+      <div class="card-body">
+        <p>Figma's built-in AI now turns rough concepts into visual drafts quickly. Instead of waiting days for mockups, PMs can generate layout suggestions, adjust text content, and explore design variations inside the tool. Bridges the gap between verbal specs and visual alignment with engineering.</p>
+      </div>
+      <div class="tags"><span class="tag">Prototyping</span><span class="tag">Design</span><span class="tag">Speed</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">📋</div>
+        <div class="card-title">ChatPRD — Agentic PRD & Spec Writer</div>
+        <span class="tool-badge hot">Hot</span>
+      </div>
+      <div class="card-body">
+        <p>Agentic capabilities let engineers draft specs, designers generate requirements, and junior PMs produce senior-level work autonomously. Particularly useful for high-volume spec work and cross-functional teams where clarity of requirements is a bottleneck.</p>
+      </div>
+      <div class="tags"><span class="tag">Documentation</span><span class="tag">PRDs</span><span class="tag">Specs</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🗺️</div>
+        <div class="card-title">Productboard — AI-Powered Roadmap Prioritization</div>
+        <span class="tool-badge trending">Trending</span>
+      </div>
+      <div class="card-body">
+        <p>Connects user insights directly to feature prioritization using AI-powered scoring. Particularly strong at linking customer feedback volume and sentiment to roadmap sequencing, making stakeholder conversations more data-driven and defensible.</p>
+      </div>
+      <div class="tags"><span class="tag">Roadmapping</span><span class="tag">Prioritization</span><span class="tag">Customer Feedback</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🔍</div>
+        <div class="card-title">Kraftful — Bulk Feedback Intelligence</div>
+        <span class="tool-badge trending">Trending</span>
+      </div>
+      <div class="card-body">
+        <p>Processes large volumes of user comments, support tickets, and survey data into actionable insights. Purpose-built to turn user sentiment into roadmap decisions without the manual tagging and spreadsheet hell that used to consume discovery sprints.</p>
+      </div>
+      <div class="tags"><span class="tag">Feedback Analysis</span><span class="tag">Sentiment</span><span class="tag">Discovery</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🧪</div>
+        <div class="card-title">Dovetail — Pattern Recognition Across User Interviews</div>
+        <span class="tool-badge trending">Trending</span>
+      </div>
+      <div class="card-body">
+        <p>Analyzes user interviews and research data to find patterns across sessions. Now deeply integrated with AI to automatically surface themes, tag evidence, and generate insight reports — reducing analysis time from days to under an hour for many teams.</p>
+      </div>
+      <div class="tags"><span class="tag">Research Analysis</span><span class="tag">Qualitative</span><span class="tag">Insights</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">⚡</div>
+        <div class="card-title">BuildBetter.ai — Customer Intelligence Hub</div>
+        <span class="tool-badge trending">Trending</span>
+      </div>
+      <div class="card-body">
+        <p>Centralizes customer insights from calls, tickets, and feedback and automates prioritization with claimed 95% accuracy. Particularly suited for B2B teams with high-volume customer touchpoints across sales, CS, and support.</p>
+      </div>
+      <div class="tags"><span class="tag">B2B</span><span class="tag">Customer Insights</span><span class="tag">Prioritization</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🛡️</div>
+        <div class="card-title">ServiceNow AI Gateway — March 2026 Release</div>
+        <span class="tool-badge new">New Release</span>
+      </div>
+      <div class="card-body">
+        <p>The March 2026 update activates <em>enforcement</em> for AI Steward approval decisions — meaning governance over which AI agents can connect to which systems is now actively enforced, not just logged. Key for enterprise PMs managing multi-agent architectures where data flow controls matter for compliance.</p>
+      </div>
+      <div class="tags"><span class="tag">Enterprise</span><span class="tag">AI Governance</span><span class="tag">Agents</span><span class="tag green">Just Launched</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">🤖</div>
+        <div class="card-title">Microsoft Agent 365 — Enterprise Agent Control Plane</div>
+        <span class="tool-badge new">New</span>
+      </div>
+      <div class="card-body">
+        <p>A unified control plane for governing Microsoft 365 Copilot and agents across enterprise environments. IT and product leaders can now centrally manage which AI agents are deployed, what data they can access, and how they behave — bringing much-needed governance to the proliferation of workplace AI agents.</p>
+      </div>
+      <div class="tags"><span class="tag">Enterprise</span><span class="tag">Microsoft 365</span><span class="tag">AI Governance</span><span class="tag green">Just Launched</span></div>
+    </div>
+
+    <div class="card tool-card">
+      <div class="card-top">
+        <div class="card-icon">💬</div>
+        <div class="card-title">AgentDiscuss — AI Agent Collaboration Platform</div>
+        <span class="tool-badge new">Launched Mar 16</span>
+      </div>
+      <div class="card-body">
+        <p>Launched on Product Hunt by Garry Tan on March 16, 2026. AgentDiscuss is a new platform focused on AI agent collaboration and discussion — enabling teams to coordinate multiple AI agents on shared tasks. Early community buzz positions it as infrastructure for multi-agent product workflows.</p>
+      </div>
+      <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">Collaboration</span><span class="tag green">Just Launched</span></div>
+    </div>
+
+    <!-- Sources -->
+    <div class="sources">
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School — Product Management Trends: 11 Shifts Shaping 2026</a></li>
+        <li><a href="https://antmurphy.medium.com/how-product-is-changing-in-2026-78a08f150aca" target="_blank">Ant Murphy — How Product Is Changing in 2026 (Medium)</a></li>
+        <li><a href="https://amycmitchell.substack.com/p/product-management-trends" target="_blank">Amy Mitchell — 2026 Trends in Product Management (Substack)</a></li>
+        <li><a href="https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management" target="_blank">Lenny Rachitsky — How AI Will Impact Product Management</a></li>
+        <li><a href="https://userback.io/blog/future-of-product-management/" target="_blank">Userback — The Future of Product Management: 7 Trends Shaping 2026</a></li>
+        <li><a href="https://www.airtable.com/articles/product-management-trends" target="_blank">Airtable — Product Management Trends 2026: 10 Future Predictions</a></li>
+        <li><a href="https://blog.buildbetter.ai/best-ai-tools-for-product-managers-2026/" target="_blank">BuildBetter.ai — 25 Best AI Tools for Product Managers in 2026</a></li>
+        <li><a href="https://innerview.co/blog/top-ai-tools-for-product-managers-in-2026-comprehensive-guide-to-boost-your-workflow" target="_blank">Innerview — Top AI Tools for Product Managers in 2026</a></li>
+        <li><a href="https://cpoclub.com/tools/best-ai-product-management-tools/" target="_blank">CPO Club — 19 Best AI Product Management Tools Reviewed in 2026</a></li>
+        <li><a href="https://www.svpg.com/articles/" target="_blank">SVPG — Product Management Articles (Christian Idiodi, March 2026)</a></li>
+        <li><a href="https://storiesonboard.com/blog/ai-agents-product-management-2026" target="_blank">StoriesOnBoard — AI Agents In Product Management: What Changes in 2026</a></li>
+        <li><a href="https://aitoolly.com/ai-news/article/2026-03-17-agentdiscuss-launches-on-product-hunt-a-new-platform-for-ai-agent-collaboration-and-discussion" target="_blank">AIToolly — AgentDiscuss Launches on Product Hunt (March 17, 2026)</a></li>
+        <li><a href="https://www.servicenow.com/community/now-assist-articles/ai-gateway-what-s-new-in-the-march-2026-release/ta-p/3501670" target="_blank">ServiceNow — AI Gateway: What's New in the March 2026 Release</a></li>
+        <li><a href="https://www.microsoft.com/insidetrack/blog/shaping-ai-management-at-microsoft-with-agent-365-and-copilot-controls/" target="_blank">Microsoft Inside Track — Agent 365 and Copilot Controls</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    Generated automatically on March 23, 2026 · PM Daily Digest for Leonardo · Powered by Claude
+  </footer>
+
+</body>
+</html>

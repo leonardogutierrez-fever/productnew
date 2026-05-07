@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PM Daily Digest — April 20, 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+      border-radius: 16px;
+      padding: 36px 40px;
+      margin-bottom: 28px;
+      color: #fff;
+    }
+
+    header .label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a0c4ff;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    header .subtitle {
+      font-size: 14px;
+      color: #c8d8f0;
+    }
+
+    .toc {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      border-left: 4px solid #0f3460;
+      font-size: 14px;
+    }
+
+    .toc h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .toc a {
+      display: block;
+      color: #0f3460;
+      text-decoration: none;
+      padding: 3px 0;
+      font-weight: 500;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    section {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .section-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .icon-blue  { background: #e8f0fe; }
+    .icon-green { background: #e6f4ea; }
+    .icon-purple{ background: #f3e8fd; }
+
+    .section-header h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1d1d1f;
+    }
+
+    .section-header .source-tag {
+      margin-left: auto;
+      font-size: 11px;
+      color: #8e8e93;
+      white-space: nowrap;
+    }
+
+    .article {
+      margin-bottom: 22px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid #f4f4f6;
+    }
+
+    .article:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 2px 8px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+
+    .tag-svpg    { background: #e8f0fe; color: #1a73e8; }
+    .tag-lenny   { background: #fde8f0; color: #c2185b; }
+    .tag-trend   { background: #e6f4ea; color: #1e8449; }
+    .tag-tool    { background: #f3e8fd; color: #7b1fa2; }
+    .tag-insight { background: #fff3e0; color: #e65100; }
+
+    .article-source {
+      font-size: 11px;
+      color: #8e8e93;
+    }
+
+    .article h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1d1d1f;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .article p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.65;
+    }
+
+    .article a {
+      color: #0f3460;
+      font-weight: 500;
+    }
+
+    .highlight-box {
+      background: #f0f7ff;
+      border: 1px solid #cce0ff;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: #1a3a5c;
+      line-height: 1.6;
+    }
+
+    .highlight-box strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #0f3460;
+    }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .tool-grid { grid-template-columns: 1fr; }
+      section { padding: 20px 18px; }
+      header { padding: 28px 24px; }
+    }
+
+    .tool-card {
+      background: #fafafa;
+      border: 1px solid #ebebeb;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .tool-card .tool-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1d1d1f;
+      margin-bottom: 4px;
+    }
+
+    .tool-card .tool-category {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #7b1fa2;
+      margin-bottom: 6px;
+    }
+
+    .tool-card p {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.55;
+    }
+
+    .callout {
+      background: linear-gradient(135deg, #f0f7ff, #e8f0fe);
+      border-left: 4px solid #1a73e8;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #1a3a5c;
+      line-height: 1.65;
+    }
+
+    .callout em {
+      font-style: italic;
+      color: #1a73e8;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #8e8e93;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #e5e5e5;
+      line-height: 1.7;
+    }
+
+    footer a {
+      color: #0f3460;
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div class="label">PM Daily Digest</div>
+    <h1>What's Interesting in Product Management</h1>
+    <div class="subtitle">Monday, April 20, 2026 &nbsp;·&nbsp; Curated from top PM blogs &amp; resources</div>
+  </header>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc">
+    <h3>In this issue</h3>
+    <a href="#practices">🧠 New Practices &amp; Tips from Top PM Blogs</a>
+    <a href="#ai-tools">🤖 New &amp; Notable AI Tools for Product Managers</a>
+    <a href="#reading">📚 What to Read This Week</a>
+  </div>
+
+  <!-- SECTION 1: PRACTICES & TIPS -->
+  <section id="practices">
+    <div class="section-header">
+      <div class="section-icon icon-blue">🧠</div>
+      <h2>New Practices &amp; Tips from Top PM Blogs</h2>
+    </div>
+
+    <!-- SVPG: Product Coaching & AI -->
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-svpg">SVPG</span>
+        <span class="article-source">svpg.com · Marty Cagan</span>
+      </div>
+      <h3>AI Is Now Your Best Product Coach — And It's Always Available</h3>
+      <p>In a significant shift from SVPG's decades-long advocacy for human coaching, Marty Cagan argues that AI models now offer something previously impossible: continuous, on-demand coaching tailored to each product creator. AI can dramatically accelerate the learning curve for PMs, designers, and engineers, providing real-time feedback on product decisions, PRD quality, and strategic framing — without waiting for a quarterly 1:1.</p>
+      <div class="highlight-box">
+        <strong>Key takeaway:</strong>
+        Treat AI as a thinking partner you can challenge and interrogate at any point in your workflow. Use it to stress-test your opportunity assessments, pressure-check your prioritization reasoning, and get instant feedback on your writing before it goes to stakeholders.
+      </div>
+    </div>
+
+    <!-- SVPG: Era of the Product Creator -->
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-svpg">SVPG</span>
+        <span class="article-source">svpg.com · April 2026</span>
+      </div>
+      <h3>The Era of the Product Creator Has Arrived</h3>
+      <p>SVPG's latest framing redefines what a product manager does in the AI era. The shift: PMs are no longer just "managers of a roadmap and backlog" — they are <em>product creators</em>, responsible for building a learning machine around customers, data, and autonomous agents. The teams that win will treat AI, design, and experimentation as their default way of working, not as optional add-ons.</p>
+      <div class="highlight-box">
+        <strong>Practical shift for your team:</strong>
+        Move your weekly rituals from "what did we ship?" to "what did we learn?" Build structured loops: continuous discovery → rapid experimentation → validated bets → shipping. AI compresses the time between each step.
+      </div>
+    </div>
+
+    <!-- Lenny's: AI Agents -->
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-lenny">Lenny's Newsletter</span>
+        <span class="article-source">lennysnewsletter.com · April 15, 2026</span>
+      </div>
+      <h3>Not All AI Agents Are Created Equal — Know the Difference</h3>
+      <p>Lenny Rachitsky's latest deep dive separates AI agents into two practical categories: <strong>productivity agents</strong> (save you time on tasks you already do) and <strong>capability agents</strong> (let you do things you couldn't do before). Most PMs are stuck in productivity mode. The real unlock for 2026 is designing workflows around capability agents — ones that run research autonomously, synthesize user signal, and surface insights without being asked.</p>
+      <div class="highlight-box">
+        <strong>Action item:</strong>
+        Audit your current AI usage. How much of it is "make this faster" vs. "make this possible"? Aim to move at least one core PM workflow — user research synthesis, competitive scanning, or release note generation — into a fully autonomous agent loop this quarter.
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Agentic Workflows Practices -->
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-trend">Trend</span>
+        <span class="article-source">Productside · AI PM Tools Directory · April 2026</span>
+      </div>
+      <h3>Agentic Workflows: The New PM Operating System</h3>
+      <p>Multiple PM thought leaders are converging on the same idea: the PM role in 2026 is less about <em>doing tasks</em> and more about <em>orchestrating systems</em>. Agentic workflows — where AI handles repeatable research and documentation while humans focus on strategy and judgment — are moving from pilot to standard practice at fast-moving product teams.</p>
+      <p style="margin-top: 10px;">Here's what the most effective agentic PM setups share:</p>
+      <div class="highlight-box" style="margin-top: 10px;">
+        <strong>1. Persistent context workspace:</strong> A shared AI "product brain" that holds your personas, constraints, OKRs, and competitive landscape. Every new task inherits this context — outputs stop being generic and start being tailored.
+      </div>
+      <div class="highlight-box" style="margin-top: 10px; background: #f6fff8; border-color: #c8e6c9;">
+        <strong>2. Clear human/AI division of labor:</strong> Automate anything with a clear definition of done (transcription, tagging, summarization, first drafts). Keep humans responsible for trade-offs, narrative, product taste, and risk.
+      </div>
+      <div class="highlight-box" style="margin-top: 10px; background: #fff8f0; border-color: #ffe0b2;">
+        <strong>3. Human-in-the-loop safeguards:</strong> No agent should autonomously delete data, make financial decisions, or send external communications without review. Build explicit approval gates.
+      </div>
+    </div>
+
+    <!-- Discovery with AI -->
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-insight">Best Practice</span>
+        <span class="article-source">Productboard Blog · Ainna.ai · April 2026</span>
+      </div>
+      <h3>Supercharging Product Discovery with AI: What's Working Now</h3>
+      <p>The continuous discovery practices Teresa Torres has championed are getting a major AI upgrade. Teams are now combining structured discovery methodologies with AI-powered tooling to achieve what was previously impossible: real-time, quantified insight into user needs at scale.</p>
+      <ul style="margin: 12px 0 0 20px; font-size: 14px; color: #444; line-height: 2;">
+        <li><strong>Feedback ingestion at scale:</strong> AI platforms now pull from calls, tickets, surveys, interviews, and reviews into one queryable layer — PMs can ask "what's our top friction in onboarding?" and get a grounded answer in seconds.</li>
+        <li><strong>ARR-weighted insight prioritization:</strong> AI links user problems to account data, so you can see which unmet needs represent the highest churn risk or revenue expansion opportunity.</li>
+        <li><strong>Interview-to-insight in minutes:</strong> LLM-powered transcription and synthesis turns 10 user interviews into actionable themes within the hour — not the week.</li>
+      </ul>
+      <div class="callout">
+        <em>"The organizations that will dominate the next decade are not the ones with the best AI tools — they're the ones with the best innovation systems, where AI is embedded in a methodology that connects discovery to validation to realization."</em> — AI in PM Guide 2026
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: AI TOOLS -->
+  <section id="ai-tools">
+    <div class="section-header">
+      <div class="section-icon icon-purple">🤖</div>
+      <h2>New &amp; Notable AI Tools for Product Managers</h2>
+    </div>
+
+    <p style="font-size: 14px; color: #555; margin-bottom: 20px; line-height: 1.6;">
+      The PM tooling landscape is maturing fast. The trend in 2026: tools are moving from <em>point solutions</em> to <em>integrated AI layers</em> embedded directly in your existing workflow. Here are the standout tools and updates making waves this week.
+    </p>
+
+    <div class="tool-grid">
+      <div class="tool-card">
+        <div class="tool-category">Feedback &amp; Research</div>
+        <div class="tool-name">Dovetail AI — Magic Search</div>
+        <p>Dovetail's newest flagship feature: semantic search across <em>all</em> your research data. Automatically detects themes, clusters highlights, identifies speakers, and generates interview summaries. Moving from "research archive" to "always-on insight engine."</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Roadmapping &amp; Prioritization</div>
+        <div class="tool-name">Productboard AI — Smart Prioritization</div>
+        <p>Now uses ML to score features by likely impact on adoption, revenue, and churn — combining usage data, sentiment scores, and market signals. PMs using it report saving 3–6 hours/week on writing and prioritization prep alone.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Strategy &amp; Documentation</div>
+        <div class="tool-name">Aha! AI — Feedback Summarizer</div>
+        <p>Auto-summarizes qualitative customer feedback into ranked, prioritized feature requests. Integrated directly into Aha!'s roadmap editor so you can go from raw signal to roadmap item in one flow. Strong for teams who care about voice-of-customer traceability.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">PRD &amp; Spec Writing</div>
+        <div class="tool-name">ChatPRD</div>
+        <p>Purpose-built for drafting and refining PRDs and product specs. Especially strong at generating structured first drafts from a short brief, and iterating with stakeholder feedback. A good starting point before using Claude or Notion AI for polish.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Prototyping &amp; Design</div>
+        <div class="tool-name">Figma AI — Layout Generator</div>
+        <p>Turn rough concepts into explorable visual drafts directly inside Figma. Generates layout suggestions, adjusts copy, and explores design variations — significantly reducing iteration cycles between PM and design on early-stage features.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Meeting Intelligence</div>
+        <div class="tool-name">AI Meeting Tools (Fireflies, Granola, etc.)</div>
+        <p>The new standard: auto-join Zoom/Meet/Teams, transcribe in 30+ languages, generate AI summaries, and — the real differentiator — <strong>multi-meeting intelligence</strong> that extracts recurring patterns across all your customer calls over time.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Market Research</div>
+        <div class="tool-name">Perplexity — Cited Market Research</div>
+        <p>PMs are using Perplexity as a fast, cited alternative to manual competitive research. Ask it to compare pricing models, summarize competitor positioning, or pull analyst quotes — and get linked sources you can drop directly into a brief.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-category">Agentic Coding &amp; Prototyping</div>
+        <div class="tool-name">Claude Code + v0 + Cursor</div>
+        <p>The emerging stack for PM-driven rapid prototyping. PMs are using v0 to spec UI components in plain language, Cursor for lightweight code edits, and Claude Code for multi-step autonomous workflows — enabling PMs to test ideas without waiting for eng cycles.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: 20px;">
+      <em>"Every single respondent uses AI tools, with 94% relying on them daily. PMs report saving an average of four hours on each task."</em> — Productboard Survey of 379 Enterprise Product Professionals, 2025
+    </div>
+  </section>
+
+  <!-- SECTION 3: READING LIST -->
+  <section id="reading">
+    <div class="section-header">
+      <div class="section-icon icon-green">📚</div>
+      <h2>What to Read This Week</h2>
+    </div>
+
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-svpg">SVPG</span>
+      </div>
+      <h3><a href="https://www.svpg.com/product-coaching-and-ai/" target="_blank">Product Coaching and AI — Marty Cagan, SVPG</a></h3>
+      <p>How AI is reshaping mentorship and skill development for product teams. A must-read if you're thinking about how to level up your team's PM craft in the age of AI assistants.</p>
+    </div>
+
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-lenny">Lenny's Newsletter</span>
+      </div>
+      <h3><a href="https://www.lennysnewsletter.com/p/make-product-management-fun-again-9f6" target="_blank">Make Product Management Fun Again With AI Agents — Lenny Rachitsky</a></h3>
+      <p>A practical and energizing piece on reclaiming the creative, strategic parts of the PM role by offloading the tedious ones to AI agents. Includes specific workflow patterns you can adopt.</p>
+    </div>
+
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-svpg">SVPG</span>
+      </div>
+      <h3><a href="https://www.svpg.com/ai-product-management-2-years-in/" target="_blank">AI Product Management: 2 Years In — SVPG</a></h3>
+      <p>A retrospective on how the PM role has actually evolved since AI tools became mainstream. Honest, clear-eyed, and grounded in what's changed vs. what's hype.</p>
+    </div>
+
+    <div class="article">
+      <div class="article-meta">
+        <span class="tag tag-trend">Deep Dive</span>
+      </div>
+      <h3><a href="https://www.svpg.com/the-era-of-the-product-creator/" target="_blank">The Era of the Product Creator — SVPG</a></h3>
+      <p>The philosophical counterpart to the tactical AI posts: what does it mean to <em>create</em> product in a world where AI handles more and more execution? Worth bookmarking and sharing with your team leads.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Sources: <a href="https://www.svpg.com" target="_blank">svpg.com</a> &nbsp;·&nbsp; <a href="https://www.lennysnewsletter.com" target="_blank">lennysnewsletter.com</a> &nbsp;·&nbsp; <a href="https://productside.com/the-ai-product-management-workflows-2026/" target="_blank">Productside</a> &nbsp;·&nbsp; <a href="https://aipmtools.org/articles/best-ai-product-management-tools-2026" target="_blank">AI PM Tools Directory</a> &nbsp;·&nbsp; <a href="https://toolstackpm.com/tools/dovetail/features/ai-features" target="_blank">ToolStack</a> &nbsp;·&nbsp; <a href="https://monday.com/blog/rnd/ai-for-product-managers/" target="_blank">Monday.com Blog</a> &nbsp;·&nbsp; <a href="https://ainna.ai/resources/faq/ai-product-management" target="_blank">Ainna.ai</a> &nbsp;·&nbsp; <a href="https://www.productboard.com/blog/how-to-do-product-discovery-with-ai/" target="_blank">Productboard Blog</a></p>
+    <p style="margin-top: 8px;">Generated automatically on April 20, 2026 &nbsp;·&nbsp; PM Daily Digest for Leonardo</p>
+  </footer>
+
+</div>
+</body>
+</html>

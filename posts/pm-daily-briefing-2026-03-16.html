@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM Daily Briefing — March 16, 2026</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --accent: #4f46e5;
+      --accent-light: #eef2ff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --green: #10b981;
+      --green-light: #ecfdf5;
+      --orange: #f59e0b;
+      --orange-light: #fffbeb;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: .25rem;
+    }
+    header .date {
+      font-size: .95rem;
+      color: var(--muted);
+    }
+    .section {
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      padding: .5rem .75rem;
+      border-radius: 8px;
+    }
+    .section-title.practices { background: var(--accent-light); color: var(--accent); }
+    .section-title.tools { background: var(--green-light); color: var(--green); }
+    .section-title.reading { background: var(--orange-light); color: var(--orange); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+      transition: box-shadow .2s;
+    }
+    .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.06); }
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: .4rem;
+      color: var(--text);
+    }
+    .card p {
+      font-size: .93rem;
+      color: var(--muted);
+    }
+    .card .source {
+      display: inline-block;
+      margin-top: .6rem;
+      font-size: .8rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card .source:hover { text-decoration: underline; }
+    .tag {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      padding: .15rem .5rem;
+      border-radius: 4px;
+      margin-bottom: .5rem;
+    }
+    .tag.trend { background: var(--accent-light); color: var(--accent); }
+    .tag.tool { background: var(--green-light); color: var(--green); }
+    .tag.tip { background: var(--orange-light); color: var(--orange); }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: .82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Product Manager Daily Briefing</h1>
+      <div class="date">Monday, March 16, 2026</div>
+    </header>
+
+    <!-- SECTION 1: NEW PRACTICES & TIPS -->
+    <div class="section">
+      <div class="section-title practices">&#128218; New Practices &amp; Tips</div>
+
+      <div class="card">
+        <span class="tag trend">Trend</span>
+        <h3>Learning Speed Is Your Moat</h3>
+        <p>AI lets anyone clone product experience, workflows, and messaging in weeks. The real competitive advantage in 2026 is how quickly your org notices what's changing, updates its beliefs, and ships a different answer. Invest in feedback loops, not just features.</p>
+        <a class="source" href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School — PM Trends 2026 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tip">Tip</span>
+        <h3>Agile 2.0 — Keep the Principles, Ditch the Ceremony</h3>
+        <p>Top teams are rediscovering agile's core while dropping the ceremonies that slow them down. Ship small, iterate fast, and adapt. Meetings are for decisions, not status updates. Async-first doesn't mean no meetings — it means purposeful ones.</p>
+        <a class="source" href="https://amycmitchell.substack.com/p/product-management-trends" target="_blank">Amy Mitchell's Substack &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tip">Tip</span>
+        <h3>Outcomes Over Outputs — Tie Everything to Impact</h3>
+        <p>High-performing teams now tie promotions and decision-making to long-term outcomes, not feature launches. Don't prioritize based on stakeholder opinions — prioritize based on measurable outcomes, like reducing onboarding drop-off by 20%.</p>
+        <a class="source" href="https://productschool.com/blog/product-fundamentals/product-management-best-practices" target="_blank">Product School — Best Practices &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag trend">Trend</span>
+        <h3>Product Explainability for AI Systems</h3>
+        <p>Products are increasingly evaluated by AI systems before humans interact with them. "Product explainability" is how clearly a product communicates its purpose, value, behavior, and limits — both to people and to machines. This is a new dimension PMs need to design for.</p>
+        <a class="source" href="https://userback.io/blog/future-of-product-management/" target="_blank">Userback — Future of PM &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tip">Tip</span>
+        <h3>Business Ownership Mindset Is Non-Negotiable</h3>
+        <p>Business outcomes are no longer a downstream PM concern. There's low tolerance for products that don't pull their weight. Learn to frame every product decision in business terms — even within a narrow scope. 92% of PM leaders now tie their work directly to revenue.</p>
+        <a class="source" href="https://www.airtable.com/articles/product-management-trends" target="_blank">Airtable — PM Trends &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag trend">Trend</span>
+        <h3>Lenny's Take: The Future PM Looks Like an AI-Powered IC</h3>
+        <p>Lenny Rachitsky argues the future of product management looks like individual contributor PMs who leverage AI tools and productivity systems to get more done with fewer resources and management layers. AI prototyping and agentic workflows are making PM fun again.</p>
+        <a class="source" href="https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management" target="_blank">Lenny's Newsletter &rarr;</a>
+      </div>
+    </div>
+
+    <!-- SECTION 2: NEW AI TOOLS -->
+    <div class="section">
+      <div class="section-title tools">&#129302; New &amp; Notable AI Tools for PMs</div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Perplexity Comet</h3>
+        <p>Automates competitor research by pulling data directly into spreadsheets, significantly reducing weekly research time. No more manual Googling — get structured competitive insights on autopilot.</p>
+        <a class="source" href="https://bagel.ai/blog/ai-tools-for-product-managers-in-2026-a-practical-guide-by-use-case/" target="_blank">Bagel AI — PM Tools Guide &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Dovetail AI</h3>
+        <p>Specializes in qualitative research analysis — automatically identifies themes like pricing confusion or onboarding friction from user interviews, turning scattered user voices into structured product insights.</p>
+        <a class="source" href="https://innerview.co/blog/top-ai-tools-for-product-managers-in-2026-comprehensive-guide-to-boost-your-workflow" target="_blank">Innerview — Top AI Tools for PMs &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Cursor &amp; Windsurf</h3>
+        <p>AI-powered coding environments that let PMs build functional prototypes without waiting on engineering. Validate ideas faster by shipping working prototypes directly from your laptop.</p>
+        <a class="source" href="https://skillifysolutions.com/blogs/product-management/ai-tools-for-product-managers/" target="_blank">Skillify — AI Tools for PMs &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Bagel AI</h3>
+        <p>Designed to close the gap between qualitative feedback and business context. Links user feedback directly to account data and business metrics, giving PMs a complete picture for prioritization.</p>
+        <a class="source" href="https://bagel.ai/blog/ai-tools-for-product-managers-in-2026-a-practical-guide-by-use-case/" target="_blank">Bagel AI &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Anthropic Code Review (Claude Code)</h3>
+        <p>A new multi-agent AI system that identifies bugs in pull requests that human reviewers often miss. Useful for PMs who are increasingly doing code reviews or managing technical quality.</p>
+        <a class="source" href="https://blog.mean.ceo/ai-product-launches-news-march-2026/" target="_blank">AI Product Launches — March 2026 &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Notion AI (Enhanced)</h3>
+        <p>Turns half-written meeting notes into structured summaries, next steps, and draft roadmap narratives automatically. Reduces friction and context switching during roadmap planning.</p>
+        <a class="source" href="https://innerview.co/blog/top-ai-tools-for-product-managers-in-2026-comprehensive-guide-to-boost-your-workflow" target="_blank">Innerview — Top AI Tools for PMs &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tool">Tool</span>
+        <h3>Basis — Agentic Accounting Platform</h3>
+        <p>A March 2026 launch simplifying complex financial workflows for startups. Relevant for PMs managing product P&amp;Ls or working closely with finance teams on business metrics.</p>
+        <a class="source" href="https://blog.mean.ceo/ai-product-launches-news-march-2026/" target="_blank">AI Product Launches — March 2026 &rarr;</a>
+      </div>
+    </div>
+
+    <!-- SECTION 3: RECOMMENDED READING -->
+    <div class="section">
+      <div class="section-title reading">&#128240; Recommended Reading</div>
+
+      <div class="card">
+        <h3>Product Management Trends: 11 Shifts Shaping 2026</h3>
+        <p>Comprehensive overview of how AI, business ownership, and learning speed are redefining the PM role.</p>
+        <a class="source" href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h3>PMs in 2026: AI Agents, Revenue Stakes &amp; the Full-Stack Reckoning</h3>
+        <p>A deep dive into how 76% of leaders are making bigger AI bets and the rise of "agentic AI as autonomous teammates."</p>
+        <a class="source" href="https://www.webpronews.com/product-managers-in-2026-mastering-ai-agents-revenue-stakes-and-the-full-stack-reckoning/" target="_blank">WebProNews &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h3>How AI Will Impact Product Management</h3>
+        <p>Lenny Rachitsky examines which PM skills will be most and least valuable as AI reshapes the role.</p>
+        <a class="source" href="https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management" target="_blank">Lenny's Newsletter &rarr;</a>
+      </div>
+    </div>
+
+    <footer>
+      Compiled for Leonardo Gutierrez &middot; March 16, 2026 &middot; Sources include Product School, Lenny's Newsletter, Airtable, WebProNews, and others.
+    </footer>
+
+  </div>
+</body>
+</html>

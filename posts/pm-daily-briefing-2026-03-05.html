@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM Daily Briefing — March 5, 2026</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #334155;
+      --accent: #6366f1;
+      --accent-light: #818cf8;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #312e81 0%, #4f46e5 50%, #6366f1 100%);
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .header .date {
+      font-size: 1rem;
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 24px 60px;
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      background: rgba(99,102,241,0.15);
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    .section h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #f8fafc;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #f1f5f9;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.7;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-right: 6px;
+      margin-bottom: 10px;
+    }
+
+    .badge-strategy { background: rgba(52,211,153,0.15); color: var(--green); }
+    .badge-ai { background: rgba(99,102,241,0.15); color: var(--accent-light); }
+    .badge-trend { background: rgba(251,191,36,0.15); color: var(--amber); }
+    .badge-tool { background: rgba(251,113,133,0.15); color: var(--rose); }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 640px) {
+      .tool-grid { grid-template-columns: 1fr; }
+    }
+
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.2s;
+    }
+
+    .tool-card:hover {
+      border-color: var(--accent);
+    }
+
+    .tool-card h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #f1f5f9;
+    }
+
+    .tool-card .use-case {
+      font-size: 0.75rem;
+      color: var(--accent-light);
+      margin-bottom: 8px;
+    }
+
+    .tool-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .sources {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .sources h3 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .sources a {
+      display: block;
+      color: var(--accent-light);
+      text-decoration: none;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+      transition: color 0.2s;
+    }
+
+    .sources a:hover { color: #c7d2fe; }
+
+    .tldr {
+      background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(52,211,153,0.08));
+      border: 1px solid rgba(99,102,241,0.25);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 48px;
+    }
+
+    .tldr h2 {
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: var(--accent-light);
+    }
+
+    .tldr ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .tldr li {
+      padding: 4px 0;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .tldr li::before {
+      content: "→ ";
+      color: var(--accent-light);
+      font-weight: 600;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 32px;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Product Manager Daily Briefing</h1>
+    <div class="date">Thursday, March 5, 2026</div>
+  </div>
+
+  <div class="container">
+
+    <div class="tldr">
+      <h2>TL;DR — Today's Top Takeaways</h2>
+      <ul>
+        <li>76% of product leaders are increasing AI investment this year — AI prompts are now part of the weekly PM workflow</li>
+        <li>Outcome-driven narratives are replacing feature-focused roadmaps; launches are now treated as the start of adoption curves</li>
+        <li>Product explainability — how clearly a product communicates its purpose to people and AI systems — is the emerging discipline</li>
+        <li>ChatPRD, Lovable, and Innerview are gaining traction as go-to AI tools for PMs</li>
+      </ul>
+    </div>
+
+    <!-- SECTION 1: Practices & Tips -->
+    <div class="section">
+      <div class="section-label">Practices &amp; Tips</div>
+      <h2>What's Shaping PM Work Right Now</h2>
+
+      <div class="card">
+        <span class="badge badge-trend">Trend</span>
+        <h3>Outcomes Over Outputs Is No Longer Optional</h3>
+        <p>High-performing product teams have fully shifted from measuring success by launches to measuring it by impact. Promotions, roadmap decisions, and team investments are now tied to long-term user and business outcomes. A release date is the starting line, not the finish line — PMs are accountable for the entire adoption and behavior-change curve that follows.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge badge-strategy">Strategy</span>
+        <h3>Product Explainability Is the New Frontier</h3>
+        <p>With search, recommendations, and buying guidance increasingly mediated by AI systems, products need to communicate their purpose and value not just to humans but to algorithms. Product explainability — how clearly your product communicates what it does, its limits, and its value — is becoming a distinct competency for PMs to develop in 2026.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge badge-strategy">Strategy</span>
+        <h3>Adaptive Roadmaps Replace Fixed Plans</h3>
+        <p>Teams like Slack have moved away from months-long fixed roadmaps. Instead, they focus on product OKRs, clear principles, and speed — running small cross-functional squads who use AI to prototype constantly and learn quickly. Scenario planning is also gaining traction as PMs prepare for economic uncertainty and shifting market conditions.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge badge-trend">Trend</span>
+        <h3>Specialization Beats Generalization</h3>
+        <p>59% of PMs believe strategy and business acumen are the most important skills for the next 2–3 years. The market is rewarding specialists over generalists, and continuous learners over those who stand still. As AI takes over execution grunt work, strategic thinking becomes the differentiator — or as one Head of Product put it, speed without direction just creates chaos.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge badge-strategy">Strategy</span>
+        <h3>Cross-Functional Embedding Is the Norm</h3>
+        <p>The most successful product teams in 2026 fully embrace product-led growth by embedding themselves across the entire go-to-market motion. PMs partner closely with sales, marketing, and customer success, aligning around shared insights rather than siloed handoffs.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 2: AI Tools -->
+    <div class="section">
+      <div class="section-label">AI Tools</div>
+      <h2>New &amp; Noteworthy AI Tools for PMs</h2>
+
+      <div class="tool-grid">
+
+        <div class="tool-card">
+          <span class="badge badge-tool">Documentation</span>
+          <h4>ChatPRD</h4>
+          <div class="use-case">PRDs &amp; Product Docs</div>
+          <p>An AI product manager platform purpose-built for writing product documents. Generates PRDs in minutes with expert coaching and integrates into existing workflows.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="badge badge-tool">Prototyping</span>
+          <h4>Lovable</h4>
+          <div class="use-case">No-Code MVPs</div>
+          <p>Build working products without code to test ideas with real users quickly. Enables rapid iteration without engineering bottlenecks — ideal for validation before committing resources.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="badge badge-tool">User Research</span>
+          <h4>Innerview</h4>
+          <div class="use-case">Interview Analysis</div>
+          <p>Automatic transcription in 30+ languages with AI-generated summaries. Customizable views to identify patterns across user interviews at scale.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="badge badge-ai">Research</span>
+          <h4>Perplexity</h4>
+          <div class="use-case">Market &amp; Competitive Research</div>
+          <p>Multi-source data gathering with citations and a dedicated Research mode. Ideal for competitive analysis, market sizing, and staying on top of industry signals.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="badge badge-ai">Development</span>
+          <h4>Claude Code</h4>
+          <div class="use-case">Rapid Prototyping</div>
+          <p>Useful for feasibility checks, internal MVPs built to learn, and early exploration of complex flows before committing engineering resources.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="badge badge-ai">General Purpose</span>
+          <h4>Claude &amp; ChatGPT</h4>
+          <div class="use-case">Feedback Analysis</div>
+          <p>Categorize feedback themes, highlight reported issues, and organize insights. Now a core part of the weekly PM workflow for processing large datasets like support tickets and user surveys.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Sources -->
+    <div class="sources">
+      <h3>Sources</h3>
+      <a href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School — Product Management Trends: 11 Shifts Shaping 2026</a>
+      <a href="https://amycmitchell.substack.com/p/product-management-trends" target="_blank">Amy Mitchell — 2026 Trends in Product Management</a>
+      <a href="https://www.airtable.com/articles/product-management-trends" target="_blank">Airtable — Product Management Trends 2026: 10 Future Predictions</a>
+      <a href="https://antmurphy.medium.com/how-product-is-changing-in-2026-78a08f150aca" target="_blank">Ant Murphy — How Product Is Changing in 2026</a>
+      <a href="https://aipmm.com/product-management-buzz/planning-ahead-how-product-managers-can-prepare-for-2026" target="_blank">AIPMM — Planning Ahead: How PMs Can Prepare for 2026</a>
+      <a href="https://www.mbassett.com/blog/navigating-product-management-in-2026/" target="_blank">M. Bassett — Navigating Product Management in 2026</a>
+      <a href="https://skillifysolutions.com/blogs/product-management/ai-tools-for-product-managers/" target="_blank">Skillify — AI Tools for Product Managers: 20 Free &amp; Paid Tools</a>
+      <a href="https://innerview.co/blog/top-ai-tools-for-product-managers-in-2026-comprehensive-guide-to-boost-your-workflow" target="_blank">Innerview — Best AI Tools for Product Managers 2026</a>
+      <a href="https://www.builder.io/blog/best-ai-tools-for-product-managers" target="_blank">Builder.io — 10 Best AI Tools for Product Managers in 2026</a>
+      <a href="https://www.chatprd.ai/" target="_blank">ChatPRD — The #1 AI Platform for Product Managers</a>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Generated by Claude · PM Daily Briefing · March 5, 2026
+  </div>
+
+</body>
+</html>

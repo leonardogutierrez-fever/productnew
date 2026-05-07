@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PM Daily Briefing — March 9, 2026</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f5f7fa;
+            color: #2d3748;
+            line-height: 1.7;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+            padding: 48px 40px 40px;
+        }
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .header .date {
+            font-size: 14px;
+            opacity: 0.75;
+            letter-spacing: 0.5px;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            margin: 24px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .section-label {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+        }
+        .label-tips { background: #ebf5ff; color: #2b6cb0; }
+        .label-tools { background: #f0fff4; color: #276749; }
+        .label-outlook { background: #faf5ff; color: #6b46c1; }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #1a202c;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 20px 0 8px;
+            color: #2d3748;
+        }
+        p { margin-bottom: 12px; font-size: 15px; }
+        .insight-card {
+            border-left: 3px solid #4299e1;
+            padding: 14px 18px;
+            margin: 14px 0;
+            background: #f7fafc;
+            border-radius: 0 8px 8px 0;
+        }
+        .insight-card.green { border-left-color: #48bb78; }
+        .insight-card.purple { border-left-color: #9f7aea; }
+        .insight-card strong { color: #1a202c; }
+
+        .tool-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 16px;
+        }
+        .tool-card {
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 16px;
+        }
+        .tool-card .tool-name {
+            font-weight: 700;
+            font-size: 15px;
+            color: #1a202c;
+            margin-bottom: 4px;
+        }
+        .tool-card .tool-desc {
+            font-size: 13px;
+            color: #718096;
+            line-height: 1.5;
+        }
+        .tool-card .tool-tag {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-top: 8px;
+            background: #edf2f7;
+            color: #4a5568;
+        }
+
+        .stat-row {
+            display: flex;
+            gap: 16px;
+            margin: 18px 0;
+        }
+        .stat-box {
+            flex: 1;
+            text-align: center;
+            padding: 16px;
+            background: #f7fafc;
+            border-radius: 10px;
+        }
+        .stat-box .num {
+            font-size: 26px;
+            font-weight: 800;
+            color: #2b6cb0;
+        }
+        .stat-box .label {
+            font-size: 12px;
+            color: #718096;
+            margin-top: 2px;
+        }
+
+        .sources {
+            margin-top: 12px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .sources h4 {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #a0aec0;
+            margin-bottom: 8px;
+        }
+        .sources a {
+            display: block;
+            font-size: 13px;
+            color: #4299e1;
+            text-decoration: none;
+            margin-bottom: 4px;
+        }
+        .sources a:hover { text-decoration: underline; }
+
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            font-size: 12px;
+            color: #a0aec0;
+        }
+
+        @media (max-width: 600px) {
+            .tool-grid { grid-template-columns: 1fr; }
+            .stat-row { flex-direction: column; }
+            .header { padding: 32px 20px; }
+            .section { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="container">
+        <h1>PM Daily Briefing</h1>
+        <div class="date">Monday, March 9, 2026</div>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- KEY STATS -->
+    <div class="section">
+        <div class="stat-row">
+            <div class="stat-box">
+                <div class="num">78%</div>
+                <div class="label">High-performing PM teams using AI tools</div>
+            </div>
+            <div class="stat-box">
+                <div class="num">76%</div>
+                <div class="label">Product leaders increasing AI investment</div>
+            </div>
+            <div class="stat-box">
+                <div class="num">85%</div>
+                <div class="label">PMs with a seat at the strategic table</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRACTICES & TIPS -->
+    <div class="section">
+        <span class="section-label label-tips">Practices &amp; Tips</span>
+        <h2>What's Shaping PM Work Right Now</h2>
+
+        <div class="insight-card">
+            <strong>Profit-Driven Product Management</strong><br>
+            Atlassian's "State of Product in 2026" report confirms the big shift: PM teams are now measured primarily on business outcomes and profitability, not feature velocity. 90% of product professionals say their work reflects what drew them to the field — yet only 12% find driving measurable business results rewarding, signaling a gap between expectations and fulfillment.
+        </div>
+
+        <div class="insight-card green">
+            <strong>Adaptive Strategy Over Fixed Roadmaps</strong><br>
+            Teams like Slack have moved away from rigid annual roadmaps in favor of product OKRs, clear principles, and rapid cross-functional squads that prototype with AI and learn quickly. The advice from industry leaders: focus on dynamic resource allocation with clear criteria for investment decisions and regular portfolio reviews.
+        </div>
+
+        <div class="insight-card purple">
+            <strong>Product Explainability Is the New Frontier</strong><br>
+            As AI-mediated search and recommendations reshape how customers discover products, the concept of "product explainability" is gaining traction. This means ensuring your product clearly communicates its purpose, value, behavior, and limits — not just to users, but to AI systems that surface it in answers and comparisons.
+        </div>
+
+        <h3>Quick Practical Tips</h3>
+        <p>Build influence by crafting a clear product story — what you're building, why it matters, and how it connects to the business. When priorities shift, communicate reasoning openly to maintain trust.</p>
+        <p>Collaboration skills are more critical than ever as role boundaries blur. 59% of PMs say strategy and business acumen will be the most important skills for PMs in the next 2–3 years.</p>
+        <p>Specialization is being rewarded. In a world where AI handles routine work, deep domain expertise becomes the competitive edge for individual PMs.</p>
+    </div>
+
+    <!-- AI TOOLS -->
+    <div class="section">
+        <span class="section-label label-tools">AI Tools</span>
+        <h2>New &amp; Noteworthy AI Tools for PMs</h2>
+
+        <p>AI tools have become essential PM infrastructure. With PMs handling 40% more data sources than five years ago, manual synthesis is no longer viable. Companies using AI for product decisions report 35% faster time-to-market for new features.</p>
+
+        <div class="tool-grid">
+            <div class="tool-card">
+                <div class="tool-name">ChatPRD</div>
+                <div class="tool-desc">AI product manager for your team — writes product docs in minutes, offers expert coaching, and integrates into your workflow. Trusted by 100K+ PMs.</div>
+                <span class="tool-tag">Documentation</span>
+            </div>
+            <div class="tool-card">
+                <div class="tool-name">Lovable</div>
+                <div class="tool-desc">Generates full-stack web applications from minimal input, letting PMs and designers move from idea to working product rapidly.</div>
+                <span class="tool-tag">Prototyping</span>
+            </div>
+            <div class="tool-card">
+                <div class="tool-name">Bagel AI</div>
+                <div class="tool-desc">Closes the prioritization gap by linking qualitative customer feedback directly to business and account context for smarter decisions.</div>
+                <span class="tool-tag">Prioritization</span>
+            </div>
+            <div class="tool-card">
+                <div class="tool-name">Visily</div>
+                <div class="tool-desc">Gives PMs design capability without being designers — create UX screens, wireframes, and layouts via natural language inputs.</div>
+                <span class="tool-tag">Design</span>
+            </div>
+            <div class="tool-card">
+                <div class="tool-name">SuperWhisper</div>
+                <div class="tool-desc">Voice-to-text tool — press a shortcut, speak, and text appears in Notion or any app. A small change that saves hours weekly.</div>
+                <span class="tool-tag">Productivity</span>
+            </div>
+            <div class="tool-card">
+                <div class="tool-name">Innerview</div>
+                <div class="tool-desc">Auto-transcribes user interviews in 30+ languages with AI summaries and customizable views to spot patterns fast.</div>
+                <span class="tool-tag">Research</span>
+            </div>
+        </div>
+
+        <p style="margin-top: 18px; font-size: 14px; color: #718096;">
+            <strong>Getting started tip:</strong> Choose tools based on your biggest workflow bottleneck, not hype. Start with free tiers, and upgrade only when the tool measurably improves speed, clarity, or scalability.
+        </p>
+    </div>
+
+    <!-- OUTLOOK -->
+    <div class="section">
+        <span class="section-label label-outlook">Outlook</span>
+        <h2>What to Watch This Week</h2>
+
+        <p>The "full-stack PM" trend continues accelerating — PMs are expected to own go-to-market strategy, competitive positioning, and revenue impact alongside the roadmap. If you haven't already, consider how you're building these adjacent skills.</p>
+
+        <p>AI saves teams roughly 2 hours per day on average, but the biggest opportunities (prioritization, strategic planning, advanced analytics) remain underserved by current tools. Look for tools closing this gap.</p>
+
+        <p>EU Digital Product Passport regulations are rolling out in 2026 for batteries and industrial equipment, with broader categories to follow by 2030 — relevant if your products ship in the EU.</p>
+    </div>
+
+    <!-- SOURCES -->
+    <div class="section">
+        <div class="sources">
+            <h4>Sources</h4>
+            <a href="https://www.atlassian.com/blog/announcements/state-of-product-2026" target="_blank">Atlassian — The State of Product in 2026</a>
+            <a href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School — Product Management Trends: 11 Shifts Shaping 2026</a>
+            <a href="https://amycmitchell.substack.com/p/product-management-trends" target="_blank">Amy Mitchell — 2026 Trends in Product Management</a>
+            <a href="https://www.airtable.com/articles/product-management-trends" target="_blank">Airtable — Product Management Trends 2026</a>
+            <a href="https://antmurphy.medium.com/how-product-is-changing-in-2026-78a08f150aca" target="_blank">Ant Murphy — How Product is Changing in 2026</a>
+            <a href="https://bagel.ai/blog/ai-tools-for-product-managers-in-2026-a-practical-guide-by-use-case/" target="_blank">Bagel AI — AI Tools for PMs in 2026 by Use Case</a>
+            <a href="https://innerview.co/blog/top-ai-tools-for-product-managers-in-2026-comprehensive-guide-to-boost-your-workflow" target="_blank">Innerview — Best AI Tools for Product Managers 2026</a>
+            <a href="https://www.builder.io/blog/best-ai-tools-for-product-managers" target="_blank">Builder.io — 10 Best AI Tools for Product Managers</a>
+            <a href="https://userback.io/blog/future-of-product-management/" target="_blank">Userback — The Future of Product Management</a>
+            <a href="https://www.mbassett.com/blog/navigating-product-management-in-2026/" target="_blank">M. Bassett — Navigating Product Management in 2026</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    Generated on March 9, 2026 &middot; PM Daily Briefing
+</div>
+
+</body>
+</html>

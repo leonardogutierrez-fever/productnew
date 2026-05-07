@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM Daily Digest — April 6, 2026</title>
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-light: #EEF2FF;
+      --accent: #10B981;
+      --accent-light: #ECFDF5;
+      --text: #1E293B;
+      --text-muted: #64748B;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 2px solid var(--primary);
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+    header .date {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+    header .tagline {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+      font-style: italic;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .section h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .section h2 .icon { font-size: 1.4rem; }
+    .section h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 1.25rem;
+      margin-bottom: 0.4rem;
+    }
+    .section p { margin-bottom: 0.75rem; color: var(--text); }
+    .highlight-box {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+    }
+    .highlight-box.green {
+      background: var(--accent-light);
+      border-left-color: var(--accent);
+    }
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .tool-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+    .tool-card h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--primary);
+    }
+    .tool-card .use-case {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.25rem;
+    }
+    .tool-card p { font-size: 0.9rem; color: var(--text-muted); margin: 0; }
+    .sources {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .sources a { color: var(--primary); text-decoration: none; }
+    .sources a:hover { text-decoration: underline; }
+    .sources li { margin-bottom: 0.35rem; }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    @media (max-width: 600px) {
+      .tool-grid { grid-template-columns: 1fr; }
+      .section { padding: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>PM Daily Digest</h1>
+      <div class="date">Monday, April 6, 2026</div>
+      <div class="tagline">Your morning briefing on product practices &amp; AI tools</div>
+    </header>
+
+    <!-- SECTION 1: New Practices & Tips -->
+    <div class="section">
+      <h2><span class="icon">&#128218;</span> New Practices &amp; Tips</h2>
+
+      <h3>1. The Product Operating Model Gets an AI Layer</h3>
+      <p>Marty Cagan at SVPG published a landmark piece — <strong>"Product Coaching and AI"</strong> — marking a significant shift in what SVPG has advocated for two decades. The core message: AI is no longer a feature to ship; it's a coaching and capability multiplier embedded inside the product operating model itself. Product coaches should now actively use AI to accelerate discovery, synthesize customer research, and prototype solutions — not just advise on process.</p>
+
+      <h3>2. Measure Impact, Not Launches</h3>
+      <p>A consistent theme across Product School and Airtable's 2026 trend reports: high-performing product teams are tying promotions, roadmap decisions, and team incentives to long-term customer outcomes rather than shipping velocity. The shift reframes the PM's job from "what did we launch this quarter?" to "what measurably improved for our users?"</p>
+
+      <div class="highlight-box">
+        <strong>Key takeaway:</strong> If your team still celebrates launches in Slack, consider shifting rituals to celebrate outcome metrics — retention lifts, NPS movement, or revenue impact — instead.
+      </div>
+
+      <h3>3. NIHITO Is Back (and Quantified)</h3>
+      <p>Several blogs are rallying behind a specific practice borrowed from Teresa Torres and now widely adopted: a quota of <strong>10 NIHITO (Nothing Important Happens In The Office) visits per PM per quarter</strong>. The suggestion is to schedule one customer visit per week and run a cross-functional debrief after each visit to share raw insights before they're filtered through a slide deck.</p>
+
+      <h3>4. Agile — Without the Ceremony</h3>
+      <p>Product School's 2026 trends report highlights that teams are rediscovering Agile's original principles while stripping out bureaucratic ceremony. Standups are going async, sprint reviews are replaced by continuous demos, and retros are triggered by events rather than calendars. The result: faster iteration loops with less meeting overhead.</p>
+
+      <h3>5. PMs as Cross-Functional GTM Partners</h3>
+      <p>The most successful teams in 2026 are embedding product leaders across the entire go-to-market motion — partnering with sales, marketing, and customer success rather than handing off a feature and moving on. Lenny Rachitsky has emphasized this evolution in recent editions: the PM role is expanding into what he calls "the unfair role" — unfair in scope, but also unfair in its potential leverage.</p>
+
+      <div class="highlight-box green">
+        <strong>Quick tip from Amy Mitchell's Substack:</strong> Run cross-functional meetings that are decision-focused, not status-focused. Let people talk, make sure they're heard, and when priorities shift explain the reasoning clearly and calmly.
+      </div>
+    </div>
+
+    <!-- SECTION 2: New AI Tools -->
+    <div class="section">
+      <h2><span class="icon">&#129302;</span> New AI Tools for Product Managers</h2>
+
+      <p>The AI tool landscape for PMs in 2026 operates across two layers: a <strong>productivity layer</strong> (writing, research, summarization) and an <strong>expanded capability layer</strong> (prototyping, analytics, validation). Here are the most notable tools making waves right now:</p>
+
+      <div class="tool-grid">
+        <div class="tool-card">
+          <div class="use-case">PRD &amp; Specs</div>
+          <h4>ChatPRD</h4>
+          <p>The #1 AI platform purpose-built for PMs. Drafts, refines, and critiques PRDs with product-thinking baked in. Now the go-to for spec writing.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Prototyping</div>
+          <h4>Lovable 2.0</h4>
+          <p>Just launched its 2.0 release. Takes you from idea to deployed app in minutes — no code required. Ideal for validating concepts before committing eng resources.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Vibe Coding</div>
+          <h4>Replit Agent</h4>
+          <p>75% of Replit users now never write code. Describe what you want and AI builds it. PMs use it to create functional prototypes and internal tools.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">AI Coding Assistant</div>
+          <h4>Cursor &amp; Claude Code</h4>
+          <p>Cursor offers real-time code suggestions in-editor; Claude Code generates functional prototypes from natural language. Both reduce PM dependency on engineers for early-stage mockups.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Design &amp; Wireframes</div>
+          <h4>Figma AI &amp; Whimsical AI</h4>
+          <p>Figma AI generates layout suggestions and explores design variations. Whimsical AI transforms prompts into structured flowcharts and wireframes in minutes.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Research &amp; Analysis</div>
+          <h4>Perplexity (Research Mode)</h4>
+          <p>Multi-source data gathering with citations. Its dedicated Research mode is ideal for competitive analysis and exploring feature approaches before committing to a direction.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Feedback &amp; Prioritization</div>
+          <h4>Productboard AI</h4>
+          <p>AI-powered feedback analysis that connects raw customer input to strategic priorities. Helps PMs surface patterns across thousands of inputs automatically.</p>
+        </div>
+        <div class="tool-card">
+          <div class="use-case">Workspace &amp; Docs</div>
+          <h4>Notion AI</h4>
+          <p>Extends Notion's workspace with AI writing, summarization, and automation. Particularly strong for async teams managing knowledge bases and sprint documentation.</p>
+        </div>
+      </div>
+
+      <div class="highlight-box" style="margin-top: 1.25rem;">
+        <strong>Pro tip:</strong> Don't pick tools based on hype. Identify your biggest workflow bottleneck — writing, research, prototyping, or analytics — and choose the tool that addresses that specific stage. A practical starting point: take one idea from your backlog, build a quick prototype in Lovable or Replit, and test the flow before it ever hits engineering.
+      </div>
+    </div>
+
+    <!-- Sources -->
+    <div class="sources">
+      <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Sources</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li>&#8227; <a href="https://www.svpg.com/product-coaching-and-ai/" target="_blank">SVPG — Product Coaching and AI (Marty Cagan)</a></li>
+        <li>&#8227; <a href="https://productschool.com/blog/product-fundamentals/product-management-trends" target="_blank">Product School — 11 Shifts Shaping 2026</a></li>
+        <li>&#8227; <a href="https://www.airtable.com/articles/product-management-trends" target="_blank">Airtable — Product Management Trends 2026</a></li>
+        <li>&#8227; <a href="https://www.lennysnewsletter.com/" target="_blank">Lenny's Newsletter</a></li>
+        <li>&#8227; <a href="https://amycmitchell.substack.com/p/product-management-trends" target="_blank">Amy Mitchell — 2026 Trends in Product Management</a></li>
+        <li>&#8227; <a href="https://www.chatprd.ai/learn/best-ai-tools-for-product-managers" target="_blank">ChatPRD — Best AI Tools for PMs in 2026</a></li>
+        <li>&#8227; <a href="https://blog.replit.com/best-ai-tools-for-product-managers" target="_blank">Replit — Best AI Tools for Product Managers</a></li>
+        <li>&#8227; <a href="https://bagel.ai/blog/ai-tools-for-product-managers-in-2026-a-practical-guide-by-use-case/" target="_blank">Bagel AI — AI Tools by Use Case</a></li>
+        <li>&#8227; <a href="https://aitoolanalysis.com/lovable-review/" target="_blank">AI Tool Analysis — Lovable 2.0 Review</a></li>
+        <li>&#8227; <a href="https://pmready.club/product-management-best-practices/" target="_blank">PM Ready — 12 Best Practices for 2026</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>Generated automatically for Leonardo &middot; PM Daily Digest &middot; April 6, 2026</p>
+    </footer>
+
+  </div>
+</body>
+</html>

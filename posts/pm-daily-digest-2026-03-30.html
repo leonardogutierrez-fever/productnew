@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM Daily Digest — March 30, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f0f13;
+      color: #e0e0e6;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    header .date {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #8b8b9e;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 15px;
+      color: #8b8b9e;
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .section-header .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .section-header h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .icon-tips { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+    .icon-ai { background: linear-gradient(135deg, #06b6d4, #3b82f6); }
+
+    .card {
+      background: #1a1a24;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: rgba(255,255,255,0.12);
+    }
+
+    .card .source {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #6366f1;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .card h3 a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .card h3 a:hover {
+      color: #a5b4fc;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #a0a0b4;
+      margin-bottom: 12px;
+    }
+
+    .card .takeaway {
+      font-size: 13px;
+      color: #c4b5fd;
+      background: rgba(99, 102, 241, 0.08);
+      border-left: 3px solid #6366f1;
+      padding: 10px 14px;
+      border-radius: 0 6px 6px 0;
+      margin-top: 12px;
+    }
+
+    .card .takeaway strong {
+      color: #a5b4fc;
+    }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .tool-grid { grid-template-columns: 1fr; }
+    }
+
+    .tool-card {
+      background: #1a1a24;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.2s;
+    }
+
+    .tool-card:hover {
+      border-color: rgba(6,182,212,0.3);
+    }
+
+    .tool-card .tool-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .tool-card .tool-name a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .tool-card .tool-name a:hover {
+      color: #67e8f9;
+    }
+
+    .tool-tag {
+      display: inline-block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .tag-new { background: rgba(6,182,212,0.15); color: #67e8f9; }
+    .tag-update { background: rgba(234,179,8,0.15); color: #fde047; }
+    .tag-trending { background: rgba(168,85,247,0.15); color: #c4b5fd; }
+
+    .tool-card p {
+      font-size: 13px;
+      color: #a0a0b4;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 12px;
+      color: #55556a;
+    }
+
+    footer a {
+      color: #6366f1;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="date">Monday, March 30, 2026</div>
+      <h1>PM Daily Digest</h1>
+      <div class="subtitle">What's new across the top product management blogs today</div>
+    </header>
+
+    <!-- ─── SECTION 1: NEW PRACTICES & TIPS ─── -->
+    <div class="section">
+      <div class="section-header">
+        <div class="icon icon-tips">💡</div>
+        <h2>New Practices &amp; Tips</h2>
+      </div>
+
+      <div class="card">
+        <div class="source">Lenny's Newsletter — Mar 24</div>
+        <h3><a href="https://www.lennysnewsletter.com/" target="_blank">State of the Product Job Market in Early 2026</a></h3>
+        <p>Lenny Rachitsky's latest deep-dive examines how the PM job market has shifted. With AI reshaping team structures and companies expecting PMs to own broader scopes, the landscape looks fundamentally different from even a year ago. The issue also covers how PM candidates can position themselves in a market that now prizes AI fluency alongside traditional product skills.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> PMs who combine strong product fundamentals with hands-on AI prototyping skills are in the highest demand — the "full-stack PM" is becoming the baseline expectation.</div>
+      </div>
+
+      <div class="card">
+        <div class="source">SVPG — Mar 19</div>
+        <h3><a href="https://www.svpg.com/articles/" target="_blank">5 Anti-Patterns When Moving to the Product Operating Model</a></h3>
+        <p>Christian Idiodi and product coach Marcus Castenfors discuss the most common pitfalls when organizations try to move from the project model to the product model. They identify five anti-patterns: losing momentum during transformation, overcorrecting on autonomy, ignoring cross-team dependencies, misaligned leadership, and treating the shift as a product-and-tech-only exercise instead of a company-wide cultural change.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> Transformation stalls most often when leadership isn't aligned. The shift to a product operating model must be treated as an organizational change — not just a process change for product and engineering.</div>
+      </div>
+
+      <div class="card">
+        <div class="source">Lenny's Newsletter — Mar 3</div>
+        <h3><a href="https://www.lennysnewsletter.com/" target="_blank">How to Debug a Team That Isn't Working: The Waterline Model</a></h3>
+        <p>A practical framework for diagnosing why a product team is underperforming. The Waterline Model distinguishes between visible symptoms (missed deadlines, low output) and the deeper, below-the-surface issues (trust, psychological safety, unclear ownership). The post provides a step-by-step diagnostic approach PMs and leaders can use to identify root causes rather than treating symptoms.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> Most team dysfunctions are symptoms of deeper issues. Fix what's below the waterline first — trust and clarity — before optimizing processes on the surface.</div>
+      </div>
+
+      <div class="card">
+        <div class="source">Harvard Business Review — Feb 2026</div>
+        <h3><a href="https://hbr.org/2026/02/to-drive-ai-adoption-build-your-teams-product-management-skills" target="_blank">To Drive AI Adoption, Build Your Team's Product Management Skills</a></h3>
+        <p>Amanda Pratt argues that the real bottleneck to AI adoption isn't prompt engineering — it's product thinking. Employees who know how to define high-value problems, evaluate possible solutions, rapidly experiment, and integrate new practices into day-to-day work are the ones who actually make AI stick. These are core product management disciplines, and HBR says every team member needs them now.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> Stop training employees on prompt engineering alone. The PM skill set — problem definition, experimentation, and iterative integration — is what turns AI adoption from a novelty into a sustainable workflow improvement.</div>
+      </div>
+
+      <div class="card">
+        <div class="source">Productboard Blog — Mar 2026</div>
+        <h3><a href="https://www.productboard.com/blog/how-product-workflows-drive-strategic-decisions-in-2026/" target="_blank">How Product Workflows Drive Strategic Decisions in 2026</a></h3>
+        <p>Productboard's latest research reveals that 66% of product teams say measuring success is their biggest unresolved challenge, followed closely by managing feedback loops. The post recommends centralizing customer voice into a single source of truth and enforcing data quality in feedback systems. With connected context, AI becomes a force multiplier; without it, AI just adds more work.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> Centralizing your product tech stack isn't about one platform — it's about centralizing <em>context</em>. That's the prerequisite for AI to actually reduce PM busywork instead of adding to it.</div>
+      </div>
+
+    </div>
+
+    <!-- ─── SECTION 2: NEW AI TOOLS ─── -->
+    <div class="section">
+      <div class="section-header">
+        <div class="icon icon-ai">🤖</div>
+        <h2>New &amp; Notable AI Tools</h2>
+      </div>
+
+      <div class="card" style="margin-bottom: 24px;">
+        <div class="source">Replit Blog — Mar 27</div>
+        <h3><a href="https://blog.replit.com/best-ai-tools-for-product-managers" target="_blank">The Best AI Tools for Product Managers in 2026 — The Vibe Coding Era</a></h3>
+        <p>Replit published the first installment of a 6-part series on how PMs are using AI tools and "vibe coding." They break the landscape into two layers: a <strong>productivity layer</strong> (writing, research, roadmapping) and an <strong>expanded capability layer</strong> (prototyping, building, shipping). The key shift: vibe coding shrinks the gap between idea and working artifact, letting PMs prototype and validate without waiting on engineering.</p>
+        <div class="takeaway"><strong>Key takeaway:</strong> The PM tool stack now has two layers. The productivity layer (Claude, Notion AI, Dovetail, Perplexity) saves time on existing tasks. The capability layer (Replit Agent, Lovable, Cursor) lets PMs do entirely new things — like shipping working prototypes themselves.</div>
+      </div>
+
+      <div class="tool-grid">
+
+        <div class="tool-card">
+          <span class="tool-tag tag-trending">Trending</span>
+          <div class="tool-name"><a href="https://www.chatprd.ai/" target="_blank">ChatPRD</a></div>
+          <p>AI product manager for your entire team. Generates complete PRDs from a brief idea — including user personas, success metrics, edge cases, and technical considerations — in seconds. Leading the pack of AI-native PM entrants.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="tool-tag tag-update">Major Update</span>
+          <div class="tool-name"><a href="https://replit.com" target="_blank">Replit Agent 4</a></div>
+          <p>Move from product intent to working software inside a single integrated build, run, and ship environment. The new version doubles down on letting PMs go from idea to deployed prototype without writing code.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="tool-tag tag-update">AI Upgrade</span>
+          <div class="tool-name"><a href="https://maze.co" target="_blank">Maze AI</a></div>
+          <p>Now generates structured summaries from usability tests automatically. Identifies friction points from user clicks and survey responses — replacing hours of manual analysis with instant, actionable insights.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="tool-tag tag-update">AI Upgrade</span>
+          <div class="tool-name"><a href="https://linear.app" target="_blank">Linear AI</a></div>
+          <p>Designed for high-velocity product teams. New AI features cluster feedback, score features by impact, and generate stakeholder updates. A favorite among teams that want speed without sacrificing structure.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="tool-tag tag-trending">Trending</span>
+          <div class="tool-name"><a href="https://www.productboard.com/" target="_blank">Productboard AI</a></div>
+          <p>AI-powered feedback synthesis and prioritization. Surfaces risks earlier, automates customer insight summaries, and frees PMs from low-leverage coordination work. Most effective with a centralized data stack.</p>
+        </div>
+
+        <div class="tool-card">
+          <span class="tool-tag tag-new">Rising</span>
+          <div class="tool-name"><a href="https://lovable.dev" target="_blank">Lovable</a></div>
+          <p>AI app builder that hit $200M ARR in under a year. Head of Growth Elena Verna shared their playbook on Lenny's Podcast — 95% innovation, 5% optimization. Free product access is their most powerful growth lever.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── BONUS: QUOTE OF THE DAY ─── -->
+    <div class="section">
+      <div class="card" style="border-left: 3px solid #6366f1; background: linear-gradient(135deg, #1a1a24, #1e1b2e);">
+        <p style="font-size: 16px; color: #c4b5fd; font-style: italic; margin-bottom: 8px;">"In AI, product-market fit is a perishable good. The underlying technology and customer expectations evolve at such a pace that companies need to re-earn their fit every three months."</p>
+        <p style="font-size: 13px; color: #8b8b9e;">— Elena Verna, Head of Growth at Lovable, via <a href="https://www.lennysnewsletter.com/p/the-new-ai-growth-playbook-for-2026-elena-verna" target="_blank" style="color: #6366f1;">Lenny's Newsletter</a></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Compiled automatically from top PM blogs &amp; publications.</p>
+      <p style="margin-top: 6px;">Sources: <a href="https://www.lennysnewsletter.com/">Lenny's Newsletter</a> · <a href="https://www.svpg.com/articles/">SVPG</a> · <a href="https://hbr.org">HBR</a> · <a href="https://www.productboard.com/blog/">Productboard</a> · <a href="https://blog.replit.com">Replit Blog</a> · <a href="https://www.mindtheproduct.com/">Mind the Product</a></p>
+    </footer>
+
+  </div>
+</body>
+</html>
